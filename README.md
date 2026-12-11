@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I’m `arilmcpack-a11y` 👋
 
-<!--
-**arilmcpack-a11y/arilmcpack-a11y** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m building my programming journey one project at a time.
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Exploring software development and building hands-on projects
+- 🧩 Interested in learning by making useful, accessible things
+- 🤝 Open to feedback and collaboration
+
+## Find me
+
+- GitHub: [@arilmcpack-a11y](https://github.com/arilmcpack-a11y)
+
+---
+
+*This profile is a work in progress. More details will be added as I build and share projects.*
